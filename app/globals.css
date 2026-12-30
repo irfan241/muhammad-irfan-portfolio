@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------
+   Colour palette — ported from the original HTML/CSS portfolio.
+   Light theme is the default; [data-theme="dark"] swaps the variables,
+   and Tailwind colour utilities (bg-surface, text-ink, ...) read them.
+------------------------------------------------------------------- */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f5f8fc;
+  --surface: #ffffff;
+  --surface-2: #eef3fa;
+  --ink: #0b1f3a;
+  --ink-2: #22395c;
+  --muted: #54677f;
+  --line: #dde6f1;
+  --accent: #2563eb;
+  --accent-dark: #1d4ed8;
+  --accent-soft: #e8f0fe;
+  --sky: #0284c7;
+  --nav: rgba(255, 255, 255, 0.92);
+  --shadow: 0 18px 45px rgba(11, 31, 58, 0.1);
+  --shadow-sm: 0 6px 22px rgba(11, 31, 58, 0.07);
+}
+
+[data-theme="dark"] {
+  --bg: #071426;
+  --bg-soft: #0a1c33;
+  --surface: #0d2140;
+  --surface-2: #122a4d;
+  --ink: #eef4fc;
+  --ink-2: #d4e2f2;
+  --muted: #a9bdd4;
+  --line: #1e3a5f;
+  --accent: #5b9bff;
+  --accent-dark: #3b82f6;
+  --accent-soft: #14305a;
+  --sky: #38bdf8;
+  --nav: rgba(7, 20, 38, 0.92);
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 6px 22px rgba(0, 0, 0, 0.28);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 92px;
+  }
+
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    font-size: 16.5px;
+    line-height: 1.65;
+    transition: background 0.3s, color 0.3s;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-ink;
+    line-height: 1.15;
+  }
+
+  a {
+    @apply text-accent;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    * {
+      transition: none !important;
+    }
+  }
+}
+
+@layer components {
+  /* Page container: max 1160px with 20px gutters */
+  .wrap {
+    width: min(1160px, 100% - 40px);
+    margin-inline: auto;
+  }
+
+  .section-pad {
+    @apply py-[68px] md:py-[92px];
+  }
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center gap-[9px] font-bold text-[15.5px] px-[26px] py-[14px] rounded-[14px] border-[1.5px] border-transparent cursor-pointer no-underline min-h-[52px];
+    transition: transform 0.18s, background 0.18s, border-color 0.18s;
+  }
+  .btn svg {
+    @apply w-[18px] h-[18px] flex-none;
+  }
+  .btn-primary {
+    @apply bg-accent text-white shadow-btn;
+  }
+  .btn-primary:hover {
+    @apply bg-accent-dark;
+    transform: translateY(-2px);
+  }
+  .btn-ghost {
+    @apply bg-surface text-ink border-line;
+  }
+  .btn-ghost:hover {
+    @apply border-accent text-accent;
+    transform: translateY(-2px);
+  }
+  .btn-sm {
+    @apply px-5 py-[11px] text-[14.5px] rounded-xl min-h-[46px];
+  }
+
+  /* Small mono chips (tools, metrics) */
+  .tool-chip {
+    @apply font-mono text-[12.5px] font-semibold bg-accent-soft text-accent-dark px-[11px] py-[5px] rounded-lg;
+  }
+  [data-theme="dark"] .tool-chip {
+    color: #bcd6ff;
+  }
+
+  /* Editable placeholder box (project findings / recommendations) */
+  .placeholder {
+    @apply border-[1.5px] border-dashed border-line rounded-[14px] px-4 py-[14px] bg-soft text-muted text-[14.5px];
+  }
+  .placeholder b {
+    @apply text-ink-2;
+  }
+
+  /* Hero background grid */
+  .hero-grid-bg {
+    background-image: linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 56px 56px;
+    opacity: 0.35;
+    mask-image: radial-gradient(ellipse 70% 60% at 75% 20%, #000 0%, transparent 70%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 75% 20%, #000 0%, transparent 70%);
+  }
+
+  /* Portrait placeholder panel */
+  .portrait-panel {
+    background: linear-gradient(160deg, #12315e 0%, #0b1f3a 55%, #0a2a52 100%);
+  }
+  .portrait-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+    background-size: 38px 38px;
+  }
+
+  .project-visual-panel {
+    background: linear-gradient(155deg, #10294e, #0b1f3a);
+  }
+
+  /* Case-study expander (native <details>, no JS needed) */
+  details.case summary {
+    list-style: none;
+  }
+  details.case summary::-webkit-details-marker {
+    display: none;
+  }
+  details.case summary .chev {
+    transition: transform 0.2s;
+  }
+  details.case[open] summary .chev {
+    transform: rotate(180deg);
+  }
+}
