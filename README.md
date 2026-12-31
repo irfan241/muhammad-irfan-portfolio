@@ -1,4 +1,4 @@
-# Muhammad Irfan — Data Analyst Portfolio
+# Muhammad Irfan, Data Analyst Portfolio
 
 Personal portfolio website of **Muhammad Irfan**, a Data Analyst based in Lahore, Pakistan, with Amazon e-commerce and advertising experience since 2021. Built with **Next.js (App Router)** and **Tailwind CSS**, with a blog ready for regular posts and SEO set up from the start.
 
@@ -50,9 +50,9 @@ The blog index, the post page, its SEO metadata and the sitemap update automatic
 1. Put your professional photo in the `public` folder, e.g. `public/profile.jpg`
 2. In `components/Hero.js`, follow the `TODO` comment: replace the placeholder panel with a Next.js `<Image>` pointing to `/profile.jpg`
 
-### Fill in the project placeholders
+### Edit project details
 
-In `lib/data.js`, each project has `findings`, `recommendations` and `demoNote` fields with `[placeholder]` text. Replace them with your real findings, recommendations and live-demo links. Nothing on the site invents results — only add numbers you have actually measured.
+In `lib/data.js`, each project has `findings` (a list), `recommendations`, `github` and `demoUrl` or `demoNote` fields. Project images live in the `public` folder. Nothing on the site invents results, so only add numbers you have actually measured.
 
 ## Deploy free on Netlify (from GitHub)
 

@@ -4,13 +4,13 @@ import { formatDate, getAllPosts } from "@/lib/posts";
 export const metadata = {
   title: "Blog",
   description:
-    "Notes on data analytics by Muhammad Irfan — Excel, SQL, Power BI, Python and lessons from Amazon e-commerce advertising data, written in simple language.",
+    "Notes on data analytics by Muhammad Irfan: MS Excel, SQL, Power BI, Python and lessons from Amazon e-commerce advertising data, written in simple language.",
   alternates: { canonical: "/blog" },
   openGraph: {
     type: "website",
-    title: "Blog | Muhammad Irfan — Data Analyst",
+    title: "Blog | Muhammad Irfan, Data Analyst",
     description:
-      "Notes on data analytics by Muhammad Irfan — Excel, SQL, Power BI, Python and lessons from Amazon e-commerce advertising data.",
+      "Notes on data analytics by Muhammad Irfan: MS Excel, SQL, Power BI, Python and lessons from Amazon e-commerce advertising data.",
     url: "/blog",
   },
 };
@@ -32,7 +32,7 @@ export default function BlogIndexPage() {
             Notes on data, written simply
           </h1>
           <p className="text-muted mt-3.5 text-[17px]">
-            Short, practical posts on Excel, SQL, Power BI and Python — and what analysing Amazon
+            Short, practical posts on MS Excel, SQL, Power BI and Python, plus what analysing Amazon
             advertising data has taught me about business decisions.
           </p>
         </div>

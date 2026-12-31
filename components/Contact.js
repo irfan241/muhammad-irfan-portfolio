@@ -66,19 +66,19 @@ export default function Contact() {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       setStatus({
         type: "err",
-        text: "That email address doesn't look complete — please check it and try again.",
+        text: "That email address doesn't look complete. Please check it and try again.",
       });
       return;
     }
 
-    const body = `${message}\n\n— ${name} (${email})`;
+    const body = `${message}\n\n${name} (${email})`;
     const href = `mailto:${person.email}?subject=${encodeURIComponent(
       subject
     )}&body=${encodeURIComponent(body)}`;
 
     setStatus({
       type: "ok",
-      text: `Opening your email app with the message ready — just press send there. If nothing opens, email me directly at ${person.email}.`,
+      text: `Opening your email app with the message ready. Just press send there. If nothing opens, email me directly at ${person.email}.`,
     });
     window.location.href = href;
   }
@@ -87,8 +87,8 @@ export default function Contact() {
     <section id="contact" aria-labelledby="contact-h" className="section-pad bg-soft">
       <div className="wrap">
         <SectionHead kicker="Contact" id="contact-h" title="Let's talk data">
-          I&apos;m open to Data Analyst roles, internships and freelance analytics work — in
-          Lahore, elsewhere in Pakistan, or remote. The fastest way to reach me is email or
+          I&apos;m open to Data Analyst roles, internships and freelance analytics work in
+          Lahore, elsewhere in Pakistan, or remote. The fastest way to reach me is by email or
           LinkedIn.
         </SectionHead>
 

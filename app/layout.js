@@ -31,11 +31,11 @@ const jetBrainsMono = JetBrains_Mono({
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Muhammad Irfan — Data Analyst | Python, SQL, Power BI & Excel",
-    template: "%s | Muhammad Irfan — Data Analyst",
+    default: "Muhammad Irfan | Data Analyst | MS Excel, SQL, Power BI & Python",
+    template: "%s | Muhammad Irfan, Data Analyst",
   },
   description:
-    "Muhammad Irfan is a Lahore-based Data Analyst with e-commerce and Amazon advertising experience since 2021, working with Python, SQL, Power BI and Excel to turn business data into clear decisions.",
+    "Muhammad Irfan is a Lahore-based Data Analyst with e-commerce and Amazon advertising experience since 2021, working with MS Excel, SQL, Power BI and Python to turn business data into clear decisions.",
   authors: [{ name: "Muhammad Irfan" }],
   creator: "Muhammad Irfan",
   robots: { index: true, follow: true },
@@ -43,15 +43,15 @@ export const metadata = {
     type: "profile",
     locale: "en_PK",
     url: SITE_URL,
-    siteName: "Muhammad Irfan — Data Analyst",
-    title: "Muhammad Irfan — Data Analyst",
+    siteName: "Muhammad Irfan, Data Analyst",
+    title: "Muhammad Irfan, Data Analyst",
     description:
-      "Business-oriented Data Analyst combining Amazon e-commerce experience with Python, SQL, Power BI and Excel.",
+      "Business-oriented Data Analyst combining Amazon e-commerce experience with MS Excel, SQL, Power BI and Python.",
   },
   twitter: {
     card: "summary",
-    title: "Muhammad Irfan — Data Analyst",
-    description: "Python · SQL · Power BI · Excel · Business Intelligence · Predictive Analytics",
+    title: "Muhammad Irfan, Data Analyst",
+    description: "MS Excel · SQL · Power BI · Python · Business Intelligence · Predictive Analytics",
   },
   alternates: { canonical: "/" },
 };

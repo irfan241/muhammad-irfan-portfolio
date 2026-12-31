@@ -10,8 +10,8 @@ export default function Footer() {
     <footer className="border-t border-line py-[42px]">
       <div className="wrap flex flex-wrap gap-[18px] items-center justify-between">
         <p className="text-muted text-[14.5px]">
-          <strong className="text-ink">Muhammad Irfan</strong> · Data Analyst — Python · SQL ·
-          Power BI · Excel
+          <strong className="text-ink">Muhammad Irfan</strong> · Data Analyst · MS Excel · SQL ·
+          Power BI · Python
           <br />© {year} Muhammad Irfan. Built to showcase real work, honestly presented.
         </p>
         <nav className="flex gap-1.5 flex-wrap" aria-label="Footer">

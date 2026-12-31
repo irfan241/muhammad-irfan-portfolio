@@ -26,19 +26,19 @@ export default function Hero() {
             </h1>
 
             <p className="font-mono text-[13.5px] text-muted mt-[22px] leading-[1.9]">
-              <b className="text-ink-2 font-semibold">Python</b> ·{" "}
+              <b className="text-ink-2 font-semibold">MS Excel</b> ·{" "}
               <b className="text-ink-2 font-semibold">SQL</b> ·{" "}
               <b className="text-ink-2 font-semibold">Power BI</b> ·{" "}
-              <b className="text-ink-2 font-semibold">Excel</b> · Business Intelligence ·
+              <b className="text-ink-2 font-semibold">Python</b> · Business Intelligence ·
               Predictive Analytics
             </p>
 
             <p className="text-[18.5px] text-muted mt-4 max-w-[36em]">
-              I turn raw business data into clear, decision-ready insights. Since 2021 I have
-              worked with{" "}
-              <strong className="text-ink-2">Amazon e-commerce and advertising data</strong> —
-              tracking spend, sales and conversion — and I now bring that commercial grounding to
-              modern data analysis with Python, SQL and BI dashboards.
+              I turn raw business data into clear insights that help people decide what to do
+              next. Since 2021 I have worked with{" "}
+              <strong className="text-ink-2">Amazon e-commerce and advertising data</strong>,
+              tracking spend, sales and conversion every day. I now bring that same commercial
+              understanding to data analysis with MS Excel, SQL, Power BI and Python.
             </p>
 
             <div className="flex flex-wrap gap-3.5 mt-8">
@@ -103,7 +103,7 @@ export default function Hero() {
                 Data Analyst · Lahore, Pakistan
               </p>
               <p className="relative mt-[18px] text-[12.5px] text-[#9db8d8] border border-dashed border-white/40 px-3.5 py-1.5 rounded-full">
-                Professional photo — replace this placeholder
+                Professional photo placeholder
               </p>
             </div>
 

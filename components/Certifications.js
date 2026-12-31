@@ -38,15 +38,6 @@ export default function Certifications() {
               </article>
             ))}
 
-            <article className="border border-dashed border-line rounded-[18px] p-6 flex flex-col justify-center">
-              <h3 className="text-muted text-[16.5px] leading-[1.35] mb-[7px]">
-                + Add next certification
-              </h3>
-              <p className="text-muted text-sm">
-                Space reserved for future credentials — currently continuing to build skills in
-                SQL, Power BI and data engineering.
-              </p>
-            </article>
           </div>
         </div>
       </div>

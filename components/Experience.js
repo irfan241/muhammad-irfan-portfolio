@@ -16,8 +16,8 @@ export default function Experience() {
             </>
           }
         >
-          Presented honestly: this is advertising and business analytics experience — the
-          foundation my data analysis work builds on.
+          To be clear, this is advertising and business analytics experience. It is the
+          foundation that my data analysis work builds on.
         </SectionHead>
 
         <div className="relative ml-1 md:ml-2.5 pl-[30px] md:pl-[38px] before:content-[''] before:absolute before:left-[7px] before:top-2 before:bottom-2 before:w-0.5 before:bg-line">
@@ -46,9 +46,9 @@ export default function Experience() {
 
         <p className="mt-10 bg-accent-soft rounded-2xl px-6 py-5 text-ink-2 text-[15.5px]">
           <strong className="text-ink">Why this matters for data roles:</strong> I have spent
-          years being accountable for numbers that affect real revenue. That commercial judgement —
-          knowing which metric to watch, when a change is noise, and how to explain it to a
-          decision-maker — is what I now pair with Python, SQL and BI tools.
+          years being accountable for numbers that affect real revenue. I learned which metric
+          to watch, when a change is just noise, and how to explain it to a decision maker. I
+          now pair that commercial judgement with MS Excel, SQL, Power BI and Python.
         </p>
       </div>
     </section>

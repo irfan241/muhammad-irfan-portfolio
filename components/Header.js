@@ -46,7 +46,7 @@ export default function Header() {
       <div className="wrap relative flex items-center gap-[18px] min-h-[72px]">
         <Link
           href="/#home"
-          aria-label="Muhammad Irfan — home"
+          aria-label="Muhammad Irfan, home"
           className="flex items-center gap-3 no-underline text-ink mr-auto py-1.5"
         >
           <span
