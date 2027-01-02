@@ -24,15 +24,8 @@ export default function Hero() {
 
             <p className="hero-anim text-[18.5px] text-muted mt-6 max-w-[36em]" style={{ "--hero-delay": "0.16s" }}>
               Amazon advertising analyst since 2021. Now analysing business data with{" "}
-              <strong className="text-ink-2">Excel, SQL, Power BI and Python</strong>.
-            </p>
-
-            <p className="hero-anim font-mono text-[13.5px] text-muted mt-6 leading-[1.9]" style={{ "--hero-delay": "0.32s" }}>
-              <b className="text-ink-2 font-semibold">MS Excel</b> ·{" "}
-              <b className="text-ink-2 font-semibold">SQL</b> ·{" "}
-              <b className="text-ink-2 font-semibold">Power BI</b> ·{" "}
-              <b className="text-ink-2 font-semibold">Python</b> · Business Intelligence ·
-              Predictive Analytics
+              <strong className="text-ink-2">MS Excel, SQL, Power BI and Python</strong>, across
+              business intelligence and predictive analytics.
             </p>
 
             <div className="hero-anim flex flex-wrap gap-3.5 mt-8" style={{ "--hero-delay": "0.4s" }}>
