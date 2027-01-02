@@ -27,7 +27,7 @@ export default function Experience() {
                 <p className="font-mono text-[13px] text-accent">{job.period}</p>
               </div>
               <p className="text-muted font-medium text-[15.5px] mt-1 mb-5">{job.organisation}</p>
-              <ul className="grid md:grid-cols-2 gap-x-12 gap-y-2.5">
+              <ul className="grid gap-y-2.5 max-w-[720px]">
                 {job.points.map((point) => (
                   <li
                     key={point}
