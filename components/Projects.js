@@ -2,6 +2,7 @@ import Image from "next/image";
 import { projects } from "@/lib/data";
 import { Icon } from "./icons";
 import SectionHead from "./SectionHead";
+import CaseStudy from "./CaseStudy";
 
 function Field({ heading, children }) {
   return (
@@ -90,32 +91,11 @@ export default function Projects() {
                 ) : null}
               </div>
 
-              <details className="case mt-[18px]">
-                <summary className="cursor-pointer font-bold text-accent text-[15px] py-2.5 flex items-center gap-2 min-h-[40px]">
-                  Case study details
-                  <Icon name="chevronDown" className="chev w-[17px] h-[17px]" />
-                </summary>
-                <div className="pt-1.5 pb-1">
-                  <Field heading="Approach & methodology">
-                    <p className="text-ink-2 text-[15.5px]">{project.approach}</p>
-                  </Field>
-                  <Field heading="Key findings">
-                    <ul className="grid gap-2">
-                      {project.findings.map((finding) => (
-                        <li
-                          key={finding}
-                          className="text-ink-2 text-[15.5px] pl-[22px] relative before:content-[''] before:absolute before:left-0.5 before:top-[11px] before:w-[7px] before:h-[7px] before:rounded-sm before:bg-accent"
-                        >
-                          {finding}
-                        </li>
-                      ))}
-                    </ul>
-                  </Field>
-                  <Field heading="Business recommendations">
-                    <p className="text-ink-2 text-[15.5px]">{project.recommendations}</p>
-                  </Field>
-                </div>
-              </details>
+              <CaseStudy
+                approach={project.approach}
+                findings={project.findings}
+                recommendations={project.recommendations}
+              />
             </div>
           </article>
         ))}
