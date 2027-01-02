@@ -23,10 +23,8 @@ export default function Hero() {
 
 
             <p className="hero-anim text-[18.5px] text-muted mt-6 max-w-[36em]" style={{ "--hero-delay": "0.16s" }}>
-              Since 2021 I have worked with{" "}
-              <strong className="text-ink-2">Amazon e-commerce and advertising data</strong>,
-              tracking spend, sales and conversion every day. I now bring that same commercial
-              understanding to data analysis with MS Excel, SQL, Power BI and Python.
+              Amazon advertising analyst since 2021. Now analysing business data with{" "}
+              <strong className="text-ink-2">Excel, SQL, Power BI and Python</strong>.
             </p>
 
             <p className="hero-anim font-mono text-[13.5px] text-muted mt-6 leading-[1.9]" style={{ "--hero-delay": "0.32s" }}>

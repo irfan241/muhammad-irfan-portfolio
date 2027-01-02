@@ -106,7 +106,22 @@
   /* Buttons: flat, near-square, no lift or glow on hover */
   .btn {
     @apply inline-flex items-center gap-[9px] font-semibold text-[15px] px-[22px] py-[12px] rounded-[6px] border border-transparent cursor-pointer no-underline min-h-[48px];
-    transition: background 0.18s, color 0.18s, border-color 0.18s;
+    transition: background 0.18s, color 0.18s, border-color 0.18s, transform 0.18s ease;
+  }
+  .btn:hover {
+    transform: scale(1.03);
+  }
+  .btn:active {
+    transform: scale(0.98);
+  }
+  button {
+    transition: transform 0.18s ease, border-color 0.18s, color 0.18s;
+  }
+  button:hover {
+    transform: scale(1.05);
+  }
+  button:active {
+    transform: scale(0.97);
   }
   .btn svg {
     @apply w-[17px] h-[17px] flex-none;

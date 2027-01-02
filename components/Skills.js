@@ -7,8 +7,7 @@ export default function Skills() {
     <section id="skills" aria-labelledby="skills-h" className="section-pad bg-soft">
       <div className="wrap">
         <SectionHead kicker="Skills" id="skills-h" title="Technical toolkit">
-          These are the tools I actually use in my projects and day-to-day analysis. I have
-          kept this honest, with no inflated ratings.
+          Tools I actually use. No inflated ratings.
         </SectionHead>
 
         <div>

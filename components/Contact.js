@@ -87,9 +87,7 @@ export default function Contact() {
     <section id="contact" aria-labelledby="contact-h" className="section-pad bg-soft">
       <div className="wrap">
         <SectionHead kicker="Contact" id="contact-h" title="Let's talk data">
-          I&apos;m open to Data Analyst roles, internships and freelance analytics work in
-          Lahore, elsewhere in Pakistan, or remote. The fastest way to reach me is by email or
-          LinkedIn.
+          Open to Data Analyst roles and freelance work. Lahore or remote.
         </SectionHead>
 
         <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-11 lg:gap-[52px] items-start">
@@ -134,7 +132,7 @@ export default function Contact() {
           >
             <h3 className="text-[23px] mb-1.5">Send me a message</h3>
             <p className="text-muted text-[15px] mb-6">
-              Fill this in and it will open your email app with the message ready to send to me.
+              Opens your email app, message ready to send.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-4">

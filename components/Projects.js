@@ -19,8 +19,7 @@ export default function Projects() {
     <section id="projects" aria-labelledby="projects-h" className="section-pad">
       <div className="wrap">
         <SectionHead kicker="Projects" id="projects-h" title="Selected work from GitHub">
-          Three projects that show my current range: BI dashboards, predictive modelling and LLM
-          integration. The code for each one is on GitHub.
+          Dashboards, prediction, LLM tools. Code on GitHub.
         </SectionHead>
 
         {projects.map((project) => (
