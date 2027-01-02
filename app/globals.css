@@ -211,4 +211,20 @@
     animation: hero-rise 0.7s ease both;
     animation-delay: var(--hero-delay, 0s);
   }
+
+  /* Moving terms ticker below the hero */
+  @keyframes ticker-move {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  .ticker-track {
+    animation: ticker-move 26s linear infinite;
+  }
+  .ticker-track:hover {
+    animation-play-state: paused;
+  }
 }

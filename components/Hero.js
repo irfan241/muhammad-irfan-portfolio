@@ -94,26 +94,30 @@ export default function Hero() {
               </p>
             </div>
 
-            <div className="mt-4 border border-line rounded-[8px] px-5 py-4 bg-surface">
-              <p className="text-[11.5px] font-bold tracking-[0.09em] uppercase text-muted mb-2">
-                Business metrics I work with
-              </p>
-              <div
-                className="flex flex-wrap gap-[7px]"
-                aria-label="ACoS, ROAS, CTR, CPC, conversion rate, impressions, ad spend and sales"
+          </div>
+        </div>
+
+        {/* Moving ticker: business metrics he works with, like a terms marquee */}
+        <div
+          className="reveal mt-[44px] border-y border-line py-3.5 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_6%,#000_94%,transparent)]"
+          aria-label="Business metrics I work with: ACoS, ROAS, CTR, CPC, conversion rate, impressions, ad spend and sales"
+        >
+          <div className="ticker-track flex w-max items-center gap-10 pr-10">
+            {[...metrics, ...metrics].map((metric, index) => (
+              <span
+                key={`${metric}-${index}`}
+                aria-hidden={index >= metrics.length}
+                className="flex items-center gap-10 font-mono text-[13px] uppercase tracking-[0.12em] text-muted whitespace-nowrap"
               >
-                {metrics.map((metric) => (
-                  <span key={metric} className="tool-chip px-2.5 py-1">
-                    {metric}
-                  </span>
-                ))}
-              </div>
-            </div>
+                {metric}
+                <i aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-accent flex-none" />
+              </span>
+            ))}
           </div>
         </div>
 
         <div
-          className="reveal mt-[40px] border-t border-line grid grid-cols-2 lg:grid-cols-4"
+          className="reveal grid grid-cols-2 lg:grid-cols-4"
           aria-label="Profile summary"
         >
           {facts.map((fact, index) => (
