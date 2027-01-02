@@ -90,7 +90,7 @@ export default function Projects() {
                 ) : null}
               </div>
 
-              <details className="case mt-[22px] border-t border-line pt-1.5">
+              <details className="case mt-[18px]">
                 <summary className="cursor-pointer font-bold text-accent text-[15px] py-2.5 flex items-center gap-2 min-h-[40px]">
                   Case study details
                   <Icon name="chevronDown" className="chev w-[17px] h-[17px]" />
