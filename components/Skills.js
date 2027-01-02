@@ -2,6 +2,20 @@ import { skillCategories } from "@/lib/data";
 import { Icon } from "./icons";
 import SectionHead from "./SectionHead";
 
+// Original technology logos (public/icons), shown beside the skill name.
+const skillIcons = {
+  Python: "/icons/python.svg",
+  NumPy: "/icons/numpy.svg",
+  Pandas: "/icons/pandas.svg",
+  MySQL: "/icons/mysql.svg",
+  "MS SQL Server": "/icons/microsoftsqlserver.svg",
+  "Microsoft Excel": "/icons/excel.svg",
+  "Power BI": "/icons/powerbi.svg",
+  Matplotlib: "/icons/matplotlib.svg",
+  Streamlit: "/icons/streamlit.svg",
+  "Scikit-learn": "/icons/scikitlearn.svg",
+};
+
 export default function Skills() {
   return (
     <section id="skills" aria-labelledby="skills-h" className="section-pad bg-soft">
@@ -28,8 +42,16 @@ export default function Skills() {
                 {category.skills.map((skill) => (
                   <li
                     key={skill}
-                    className="text-[13.5px] font-medium border border-line text-ink-2 px-3 py-1 rounded-[4px]"
+                    className="flex items-center gap-2 text-[13.5px] font-medium border border-line bg-surface text-ink-2 px-3 py-1.5 rounded-[4px] transition-transform duration-200 hover:scale-[1.04]"
                   >
+                    {skillIcons[skill] ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={skillIcons[skill]} alt="" width={18} height={18} className="w-[18px] h-[18px] object-contain flex-none" />
+                    ) : skill === "SQL" ? (
+                      <Icon name="database" className="w-[16px] h-[16px] text-accent flex-none" />
+                    ) : skill === "Seaborn" ? (
+                      <Icon name="bars" className="w-[16px] h-[16px] text-accent flex-none" />
+                    ) : null}
                     {skill}
                   </li>
                 ))}
