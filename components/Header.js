@@ -43,21 +43,15 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-line backdrop-blur-[14px] bg-[var(--nav)]">
-      <div className="wrap relative flex items-center gap-[18px] min-h-[72px]">
+      <div className="wrap relative flex items-center gap-[18px] min-h-[64px]">
         <Link
           href="/#home"
           aria-label="Muhammad Irfan, home"
           className="flex items-center gap-3 no-underline text-ink mr-auto py-1.5"
         >
-          <span
-            aria-hidden="true"
-            className="relative grid place-items-center w-11 h-11 rounded-xl bg-navy text-white font-display font-extrabold text-base flex-none after:content-[''] after:absolute after:left-2.5 after:right-2.5 after:bottom-[7px] after:h-[3px] after:rounded-sm after:bg-accent"
-          >
-            MI
-          </span>
-          <span>
-            <b className="font-display text-[17px] block leading-[1.2]">Muhammad Irfan</b>
-            <span className="text-[12.5px] text-muted block leading-[1.2]">Data Analyst</span>
+          <span className="flex items-baseline gap-2.5">
+            <b className="font-display text-[19px] leading-none">Muhammad Irfan</b>
+            <span className="hidden sm:inline text-[12.5px] font-mono uppercase tracking-[0.08em] text-muted">Data Analyst</span>
           </span>
         </Link>
 
@@ -66,7 +60,7 @@ export default function Header() {
           aria-label="Main navigation"
           className={
             menuOpen
-              ? "absolute top-[72px] left-0 right-0 flex flex-col items-stretch bg-bg border-b border-line shadow-card-sm px-5 pt-3 pb-[18px] md:static md:flex-row md:items-center md:gap-1 md:bg-transparent md:border-0 md:shadow-none md:p-0"
+              ? "absolute top-[64px] left-0 right-0 flex flex-col items-stretch bg-bg border-b border-line shadow-card-sm px-5 pt-3 pb-[18px] md:static md:flex-row md:items-center md:gap-1 md:bg-transparent md:border-0 md:shadow-none md:p-0"
               : "hidden md:flex md:items-center md:gap-1"
           }
         >
@@ -75,7 +69,7 @@ export default function Header() {
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className="text-ink-2 no-underline font-semibold text-base md:text-[15px] px-3.5 py-[13px] md:px-[13px] md:py-2.5 rounded-[10px] hover:text-accent hover:bg-accent-soft"
+              className="text-ink-2 no-underline font-medium text-base md:text-[14.5px] px-3.5 py-[13px] md:px-[11px] md:py-2 border-b-2 border-transparent hover:text-accent hover:border-accent"
             >
               {link.label}
             </Link>
@@ -86,7 +80,7 @@ export default function Header() {
           type="button"
           onClick={toggleTheme}
           aria-label="Toggle dark mode"
-          className="w-11 h-11 rounded-xl border border-line bg-surface text-ink cursor-pointer grid place-items-center flex-none hover:border-accent hover:text-accent"
+          className="w-10 h-10 rounded-[6px] border border-line bg-transparent text-ink cursor-pointer grid place-items-center flex-none hover:border-accent hover:text-accent"
         >
           <Icon name={isDark ? "sun" : "moon"} className="w-5 h-5" />
         </button>
@@ -97,7 +91,7 @@ export default function Header() {
           aria-label={menuOpen ? "Close menu" : "Open menu"}
           aria-expanded={menuOpen}
           aria-controls="navLinks"
-          className="md:hidden w-11 h-11 rounded-xl border border-line bg-surface text-ink cursor-pointer grid place-items-center flex-none hover:border-accent hover:text-accent"
+          className="md:hidden w-10 h-10 rounded-[6px] border border-line bg-transparent text-ink cursor-pointer grid place-items-center flex-none hover:border-accent hover:text-accent"
         >
           <Icon name="menu" className="w-5 h-5" />
         </button>

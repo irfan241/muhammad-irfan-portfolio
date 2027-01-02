@@ -40,8 +40,8 @@ const contactItems = [
 ];
 
 const inputClass =
-  "w-full border-[1.5px] border-line rounded-[13px] bg-bg text-ink px-4 py-[13px] text-[15.5px] min-h-[50px] focus:outline-none focus:border-accent focus:shadow-[0_0_0_3px_var(--accent-soft)]";
-const labelClass = "block font-bold text-[14.5px] mb-2 text-ink-2";
+  "w-full border border-line rounded-[6px] bg-bg text-ink px-4 py-[12px] text-[15.5px] min-h-[48px] focus:outline-none focus:border-accent";
+const labelClass = "block font-semibold text-[14px] mb-2 text-ink-2";
 
 export default function Contact() {
   const [status, setStatus] = useState(null); // { type: "ok" | "err", text }
@@ -93,11 +93,11 @@ export default function Contact() {
         </SectionHead>
 
         <div className="grid lg:grid-cols-[0.9fr_1.1fr] gap-11 lg:gap-[52px] items-start">
-          <div className="grid gap-3.5 mt-2">
+          <div className="reveal">
             {contactItems.map((item) => {
               const inner = (
                 <>
-                  <span className="w-12 h-12 flex-none rounded-[14px] bg-accent-soft text-accent grid place-items-center">
+                  <span className="text-accent flex-none">
                     {item.icon}
                   </span>
                   <span>
@@ -109,13 +109,13 @@ export default function Contact() {
                 </>
               );
               const className =
-                "flex gap-4 items-center bg-surface border border-line rounded-2xl px-5 py-[18px] no-underline shadow-card-sm transition duration-200";
+                "flex gap-4 items-center border-b border-line py-[18px] no-underline transition-colors duration-200 first:pt-1";
               return item.href ? (
                 <a
                   key={item.label}
                   href={item.href}
                   {...(item.external ? { target: "_blank", rel: "noopener" } : {})}
-                  className={`${className} hover:border-accent hover:-translate-y-0.5`}
+                  className={`${className} hover:border-accent`}
                 >
                   {inner}
                 </a>
@@ -130,9 +130,9 @@ export default function Contact() {
           <form
             onSubmit={handleSubmit}
             noValidate
-            className="bg-surface border border-line rounded-3xl px-[22px] py-[26px] md:p-8 shadow-card-sm"
+            className="reveal bg-surface border border-line rounded-[8px] px-[22px] py-[26px] md:p-8"
           >
-            <h3 className="text-[21px] mb-1.5">Send me a message</h3>
+            <h3 className="text-[23px] mb-1.5">Send me a message</h3>
             <p className="text-muted text-[15px] mb-6">
               Fill this in and it will open your email app with the message ready to send to me.
             </p>
@@ -206,8 +206,8 @@ export default function Contact() {
                 aria-live="polite"
                 className={
                   status.type === "ok"
-                    ? "mt-4 rounded-[13px] px-4 py-3.5 text-[14.5px] bg-accent-soft text-ink-2"
-                    : "mt-4 rounded-[13px] px-4 py-3.5 text-[14.5px] bg-red-50 text-red-800 border border-red-200 dark:bg-[#3a1420] dark:text-red-300 dark:border-red-900"
+                    ? "mt-4 rounded-[6px] px-4 py-3.5 text-[14.5px] bg-accent-soft text-ink-2"
+                    : "mt-4 rounded-[6px] px-4 py-3.5 text-[14.5px] bg-red-50 text-red-800 border border-red-200 dark:bg-[#3a1420] dark:text-red-300 dark:border-red-900"
                 }
               >
                 {status.text}

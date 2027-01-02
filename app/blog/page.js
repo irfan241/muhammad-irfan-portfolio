@@ -21,13 +21,13 @@ export default function BlogIndexPage() {
   return (
     <section aria-labelledby="blog-h" className="section-pad">
       <div className="wrap">
-        <div className="max-w-[720px] mb-12">
-          <p className="font-mono text-[13px] font-semibold text-accent tracking-[0.06em] uppercase flex items-center gap-2.5 mb-3.5 before:content-[''] before:w-[30px] before:h-0.5 before:bg-accent before:rounded-sm">
+        <div className="reveal border-t-2 border-ink pt-6 mb-12 max-w-[820px]">
+          <p className="font-mono text-[12.5px] text-accent tracking-[0.12em] uppercase mb-3">
             Blog
           </p>
           <h1
             id="blog-h"
-            className="text-[clamp(30px,4vw,42px)] font-extrabold tracking-[-0.015em]"
+            className="text-[clamp(30px,4vw,42px)] tracking-[-0.01em]"
           >
             Notes on data, written simply
           </h1>
@@ -37,11 +37,11 @@ export default function BlogIndexPage() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-[22px] max-w-[960px]">
+        <div className="max-w-[820px]">
           {posts.map((post) => (
             <article
               key={post.slug}
-              className="bg-surface border border-line rounded-card p-[30px] shadow-card-sm transition duration-200 hover:-translate-y-[3px] hover:border-accent"
+              className="reveal border-t border-line py-7 first:border-t-0 first:pt-0"
             >
               <p className="font-mono text-[12.5px] font-semibold text-accent mb-3">
                 <time dateTime={post.date}>{formatDate(post.date).toUpperCase()}</time>
@@ -56,7 +56,7 @@ export default function BlogIndexPage() {
                 {post.tags.map((tag) => (
                   <li
                     key={tag}
-                    className="text-[13px] font-semibold bg-soft border border-line text-ink-2 px-3 py-1 rounded-full"
+                    className="text-[13px] font-medium border border-line text-ink-2 px-3 py-1 rounded-[4px]"
                   >
                     {tag}
                   </li>

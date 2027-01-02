@@ -1,13 +1,14 @@
-import { JetBrains_Mono, Public_Sans, Sora } from "next/font/google";
+import { JetBrains_Mono, Public_Sans, Source_Serif_4 } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Reveal from "@/components/Reveal";
 import { SITE_URL, person } from "@/lib/site";
 import "./globals.css";
 
-const sora = Sora({
+const serif = Source_Serif_4({
   subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-  variable: "--font-sora",
+  weight: ["500", "600", "700"],
+  variable: "--font-serif",
   display: "swap",
 });
 
@@ -104,7 +105,7 @@ export default function RootLayout({ children }) {
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${sora.variable} ${publicSans.variable} ${jetBrainsMono.variable}`}
+      className={`${serif.variable} ${publicSans.variable} ${jetBrainsMono.variable}`}
     >
       <body>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
@@ -115,6 +116,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <Reveal />
       </body>
     </html>
   );

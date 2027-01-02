@@ -29,16 +29,16 @@ module.exports = {
       },
       fontFamily: {
         sans: ["var(--font-public-sans)", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
-        display: ["var(--font-sora)", "system-ui", "sans-serif"],
+        display: ["var(--font-serif)", "system-ui", "sans-serif"],
         mono: ["var(--font-jetbrains-mono)", "ui-monospace", "monospace"],
       },
       boxShadow: {
         card: "var(--shadow)",
         "card-sm": "var(--shadow-sm)",
-        btn: "0 10px 26px rgba(37,99,235,.28)",
+        btn: "none",
       },
       borderRadius: {
-        card: "20px",
+        card: "8px",
       },
       maxWidth: {
         site: "1160px",

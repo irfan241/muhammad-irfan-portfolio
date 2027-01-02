@@ -95,7 +95,7 @@ export default async function BlogPostPage({ params }) {
           {post.tags.map((tag) => (
             <li
               key={tag}
-              className="text-[13px] font-semibold bg-soft border border-line text-ink-2 px-3 py-1 rounded-full"
+              className="text-[13px] font-medium border border-line text-ink-2 px-3 py-1 rounded-[4px]"
             >
               {tag}
             </li>
@@ -106,7 +106,7 @@ export default async function BlogPostPage({ params }) {
           <ContentBlock key={index} block={block} />
         ))}
 
-        <div className="mt-12 bg-accent-soft rounded-2xl px-6 py-5 text-ink-2 text-[15.5px]">
+        <div className="mt-12 border-l-2 border-accent pl-5 py-1 text-ink-2 text-[15.5px]">
           <strong className="text-ink">About the author:</strong> Muhammad Irfan is a Data
           Analyst in Lahore with Amazon e-commerce experience since 2021, working with Python,
           SQL, Power BI and Excel.{" "}

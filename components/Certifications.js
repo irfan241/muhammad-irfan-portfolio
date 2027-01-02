@@ -9,30 +9,32 @@ export default function Certifications() {
         <SectionHead kicker="Education & Certifications" id="cert-h" title="Credentials" />
 
         <div className="grid lg:grid-cols-[0.85fr_1.15fr] gap-[22px] items-start">
-          <article className="bg-navy text-white rounded-card p-8 shadow-card">
+          <article className="reveal bg-navy text-white rounded-[8px] p-8">
             <p className="font-mono text-[12.5px] text-[#9db8d8] uppercase tracking-[0.08em] mb-4">
               Education
             </p>
             <h3 className="text-white text-[23px] mb-2">{education.degree}</h3>
             <p className="text-[#c4d6ee] text-[15.5px]">{education.institution}</p>
-            <span className="inline-block mt-[18px] font-mono text-[13px] bg-white/10 px-[13px] py-1.5 rounded-full">
+            <span className="inline-block mt-[18px] font-mono text-[13px] text-[#bcd6ff]">
               {education.years}
             </span>
             <p className="text-[#c4d6ee] text-[15.5px] mt-5">{education.note}</p>
           </article>
 
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div>
             {certifications.map((cert) => (
               <article
                 key={cert.title}
-                className="bg-surface border border-line rounded-[18px] p-6 shadow-card-sm"
+                className="reveal flex gap-4 border-t border-line py-5 first:border-t-0 first:pt-1"
               >
-                <span className="w-11 h-11 rounded-[13px] bg-accent-soft text-accent grid place-items-center mb-[15px]">
-                  <Icon name="award" className="w-[22px] h-[22px]" />
+                <span className="text-accent mt-0.5 flex-none">
+                  <Icon name="award" className="w-[20px] h-[20px]" />
                 </span>
-                <h3 className="text-[16.5px] leading-[1.35] mb-[7px]">{cert.title}</h3>
-                <p className="text-muted text-sm">{cert.issuer}</p>
-                <span className="font-mono text-xs text-accent font-semibold mt-2.5 block">
+                <div className="flex-1">
+                  <h3 className="font-sans font-semibold text-[16px] leading-[1.4]">{cert.title}</h3>
+                  <p className="text-muted text-sm mt-0.5">{cert.issuer}</p>
+                </div>
+                <span className="font-mono text-xs text-accent flex-none pt-1">
                   {cert.issued}
                 </span>
               </article>

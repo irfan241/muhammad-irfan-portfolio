@@ -3,50 +3,51 @@
 @tailwind utilities;
 
 /* ------------------------------------------------------------------
-   Colour palette — ported from the original HTML/CSS portfolio.
-   Light theme is the default; [data-theme="dark"] swaps the variables,
-   and Tailwind colour utilities (bg-surface, text-ink, ...) read them.
+   Blue palette, kept from Irfan's original site. The layout is kept
+   flat and editorial: hairline rules, small corners, no soft card
+   shadows, so it reads like a working analyst's report, not a
+   template. Light is default; [data-theme="dark"] swaps variables.
 ------------------------------------------------------------------- */
 :root {
-  --bg: #ffffff;
-  --bg-soft: #f5f8fc;
+  --bg: #fcfdfe;
+  --bg-soft: #f2f6fb;
   --surface: #ffffff;
-  --surface-2: #eef3fa;
+  --surface-2: #eaf1f9;
   --ink: #0b1f3a;
-  --ink-2: #22395c;
-  --muted: #54677f;
-  --line: #dde6f1;
-  --accent: #2563eb;
-  --accent-dark: #1d4ed8;
-  --accent-soft: #e8f0fe;
+  --ink-2: #263f61;
+  --muted: #5a6d84;
+  --line: #d8e2ee;
+  --accent: #1d5fd6;
+  --accent-dark: #174eae;
+  --accent-soft: #e9f1fc;
   --sky: #0284c7;
-  --nav: rgba(255, 255, 255, 0.92);
-  --shadow: 0 18px 45px rgba(11, 31, 58, 0.1);
-  --shadow-sm: 0 6px 22px rgba(11, 31, 58, 0.07);
+  --nav: rgba(252, 253, 254, 0.94);
+  --shadow: none;
+  --shadow-sm: none;
 }
 
 [data-theme="dark"] {
   --bg: #071426;
   --bg-soft: #0a1c33;
-  --surface: #0d2140;
+  --surface: #0c1f3a;
   --surface-2: #122a4d;
   --ink: #eef4fc;
   --ink-2: #d4e2f2;
   --muted: #a9bdd4;
-  --line: #1e3a5f;
-  --accent: #5b9bff;
-  --accent-dark: #3b82f6;
+  --line: #203c61;
+  --accent: #6aa6ff;
+  --accent-dark: #8fbcff;
   --accent-soft: #14305a;
   --sky: #38bdf8;
-  --nav: rgba(7, 20, 38, 0.92);
-  --shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
-  --shadow-sm: 0 6px 22px rgba(0, 0, 0, 0.28);
+  --nav: rgba(7, 20, 38, 0.94);
+  --shadow: none;
+  --shadow-sm: none;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 92px;
+    scroll-padding-top: 84px;
   }
 
   body {
@@ -61,7 +62,8 @@
   h3,
   h4 {
     @apply font-display text-ink;
-    line-height: 1.15;
+    line-height: 1.12;
+    font-weight: 600;
   }
 
   a {
@@ -69,102 +71,86 @@
   }
 
   :focus-visible {
-    outline: 3px solid var(--accent);
+    outline: 2px solid var(--accent);
     outline-offset: 3px;
-    border-radius: 6px;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: #fff;
   }
 
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
     }
-    * {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
       transition: none !important;
     }
   }
 }
 
 @layer components {
-  /* Page container: max 1160px with 20px gutters */
   .wrap {
-    width: min(1160px, 100% - 40px);
+    width: min(1120px, 100% - 40px);
     margin-inline: auto;
   }
 
   .section-pad {
-    @apply py-[68px] md:py-[92px];
+    @apply py-[64px] md:py-[88px];
   }
 
-  /* Buttons */
+  /* Buttons: flat, near-square, no lift or glow on hover */
   .btn {
-    @apply inline-flex items-center gap-[9px] font-bold text-[15.5px] px-[26px] py-[14px] rounded-[14px] border-[1.5px] border-transparent cursor-pointer no-underline min-h-[52px];
-    transition: transform 0.18s, background 0.18s, border-color 0.18s;
+    @apply inline-flex items-center gap-[9px] font-semibold text-[15px] px-[22px] py-[12px] rounded-[6px] border border-transparent cursor-pointer no-underline min-h-[48px];
+    transition: background 0.18s, color 0.18s, border-color 0.18s;
   }
   .btn svg {
-    @apply w-[18px] h-[18px] flex-none;
+    @apply w-[17px] h-[17px] flex-none;
   }
   .btn-primary {
-    @apply bg-accent text-white shadow-btn;
+    @apply bg-accent text-white;
   }
   .btn-primary:hover {
     @apply bg-accent-dark;
-    transform: translateY(-2px);
+  }
+  [data-theme="dark"] .btn-primary {
+    color: #071426;
   }
   .btn-ghost {
-    @apply bg-surface text-ink border-line;
+    @apply bg-transparent text-ink border-line;
   }
   .btn-ghost:hover {
-    @apply border-accent text-accent;
-    transform: translateY(-2px);
+    @apply border-ink text-ink;
   }
   .btn-sm {
-    @apply px-5 py-[11px] text-[14.5px] rounded-xl min-h-[46px];
+    @apply px-[18px] py-[10px] text-[14.5px] min-h-[44px];
   }
 
-  /* Small mono chips (tools, metrics) */
+  /* Small mono labels (tools, metrics): outlined, square */
   .tool-chip {
-    @apply font-mono text-[12.5px] font-semibold bg-accent-soft text-accent-dark px-[11px] py-[5px] rounded-lg;
-  }
-  [data-theme="dark"] .tool-chip {
-    color: #bcd6ff;
+    @apply font-mono text-[12.5px] font-medium bg-transparent text-ink-2 border border-line px-[10px] py-[4px] rounded-[4px];
   }
 
-  /* Editable placeholder box (project findings / recommendations) */
   .placeholder {
-    @apply border-[1.5px] border-dashed border-line rounded-[14px] px-4 py-[14px] bg-soft text-muted text-[14.5px];
+    @apply border border-dashed border-line rounded-[6px] px-4 py-[14px] bg-soft text-muted text-[14.5px];
   }
   .placeholder b {
     @apply text-ink-2;
   }
 
-  /* Hero background grid */
-  .hero-grid-bg {
-    background-image: linear-gradient(var(--line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size: 56px 56px;
-    opacity: 0.35;
-    mask-image: radial-gradient(ellipse 70% 60% at 75% 20%, #000 0%, transparent 70%);
-    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 75% 20%, #000 0%, transparent 70%);
-  }
-
-  /* Portrait placeholder panel */
+  /* Portrait placeholder: flat navy panel, no gradient, no grid */
   .portrait-panel {
-    background: linear-gradient(160deg, #12315e 0%, #0b1f3a 55%, #0a2a52 100%);
-  }
-  .portrait-panel::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
-    background-size: 38px 38px;
+    background: #0b1f3a;
   }
 
   .project-visual-panel {
-    background: linear-gradient(155deg, #10294e, #0b1f3a);
+    background: var(--bg-soft);
   }
 
-  /* Case-study expander (native <details>, no JS needed) */
   details.case summary {
     list-style: none;
   }
@@ -176,5 +162,38 @@
   }
   details.case[open] summary .chev {
     transform: rotate(180deg);
+  }
+
+  /* Scroll reveal: fade and rise a little as elements enter.
+     Only hidden once JS confirms it can reveal them
+     (html.reveal-ready), so content is never stuck invisible. */
+  .reveal-ready .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.65s ease,
+      transform 0.65s ease;
+    transition-delay: var(--reveal-delay, 0s);
+    will-change: opacity, transform;
+  }
+  .reveal-ready .reveal.in-view {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Hero entrance on first load */
+  @keyframes hero-rise {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  .hero-anim {
+    animation: hero-rise 0.7s ease both;
+    animation-delay: var(--hero-delay, 0s);
   }
 }

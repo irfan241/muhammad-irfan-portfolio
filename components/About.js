@@ -16,7 +16,7 @@ export default function About() {
           }
         />
 
-        <div className="grid lg:grid-cols-2 gap-x-[52px] items-start [&>p]:text-ink-2 [&>p]:text-[17px] [&>p]:mb-[18px] [&_strong]:text-ink">
+        <div className="reveal grid lg:grid-cols-2 gap-x-[56px] items-start [&>p]:text-ink-2 [&>p]:text-[17px] [&>p]:mb-[20px] [&>p:first-child]:text-[19px] [&>p:first-child]:text-ink [&_strong]:text-ink [&_strong]:font-semibold">
           <p>
             My interest in data did not start in a classroom. It started at work. Since{" "}
             <strong>2021</strong> I have worked in <strong>Amazon e-commerce</strong>, running PPC

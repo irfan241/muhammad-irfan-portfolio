@@ -4,7 +4,7 @@ import { person } from "@/lib/site";
 export default function Footer() {
   const year = new Date().getFullYear();
   const linkClass =
-    "text-muted no-underline font-semibold text-[14.5px] px-3 py-[9px] rounded-[9px] hover:text-accent hover:bg-accent-soft";
+    "text-muted no-underline font-medium text-[14.5px] px-2.5 py-[9px] hover:text-accent";
 
   return (
     <footer className="border-t border-line py-[42px]">

@@ -6,7 +6,7 @@ import SectionHead from "./SectionHead";
 function Field({ heading, children }) {
   return (
     <div className="mb-4">
-      <h4 className="text-[12.5px] uppercase tracking-[0.08em] text-muted font-sans font-bold mb-[5px]">
+      <h4 className="font-mono text-[11.5px] uppercase tracking-[0.1em] text-accent font-medium mb-[5px]">
         {heading}
       </h4>
       {children}
@@ -26,10 +26,10 @@ export default function Projects() {
         {projects.map((project) => (
           <article
             key={project.slug}
-            className="bg-surface border border-line rounded-[26px] overflow-hidden shadow-card-sm mb-[30px] grid lg:grid-cols-[0.92fr_1.08fr]"
+            className="reveal border-t-2 border-ink pt-8 mb-14 grid lg:grid-cols-[0.92fr_1.08fr] gap-8 lg:gap-12"
           >
-            <div className="project-visual-panel p-5 md:p-7 flex flex-col justify-center gap-5">
-              <span className="self-start font-mono text-xs font-semibold text-[#bcd6ff] border border-white/30 px-3 py-[5px] rounded-full">
+            <div className="flex flex-col gap-4">
+              <span className="self-start font-mono text-[11.5px] uppercase tracking-[0.1em] text-accent">
                 {project.tag}
               </span>
               <Image
@@ -37,14 +37,14 @@ export default function Projects() {
                 alt={project.imageAlt}
                 width={project.imageWidth}
                 height={project.imageHeight}
-                className="w-full h-auto rounded-2xl shadow-card"
+                className="w-full h-auto rounded-[6px] border border-line"
                 sizes="(min-width: 1024px) 520px, 100vw"
               />
             </div>
 
-            <div className="px-6 py-7 md:px-9 md:py-[34px]">
-              <h3 className="text-[25px] mb-1.5">{project.title}</h3>
-              <p className="text-accent font-bold text-[14.5px] mb-5">{project.subtitle}</p>
+            <div>
+              <h3 className="text-[28px] mb-1.5">{project.title}</h3>
+              <p className="text-muted text-[15px] mb-6">{project.subtitle}</p>
 
               <Field heading="Problem statement">
                 <p className="text-ink-2 text-[15.5px]">{project.problem}</p>
@@ -85,7 +85,7 @@ export default function Projects() {
                   </a>
                 ) : null}
                 {project.demoNote ? (
-                  <span className="text-[13.5px] text-muted border border-dashed border-line px-3.5 py-2.5 rounded-xl">
+                  <span className="text-[13.5px] text-muted border border-dashed border-line px-3.5 py-2.5 rounded-[6px]">
                     {project.demoNote}
                   </span>
                 ) : null}
@@ -121,7 +121,7 @@ export default function Projects() {
           </article>
         ))}
 
-        <p className="text-center text-muted">
+        <p className="reveal text-muted border-t border-line pt-6">
           More experiments and practice projects live on my{" "}
           <a
             href="https://github.com/irfan241?tab=repositories"
