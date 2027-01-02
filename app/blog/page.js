@@ -21,7 +21,7 @@ export default function BlogIndexPage() {
   return (
     <section aria-labelledby="blog-h" className="section-pad">
       <div className="wrap">
-        <div className="reveal border-t-2 border-ink pt-6 mb-12 max-w-[820px]">
+        <div className="reveal mb-10 max-w-[820px]">
           <p className="font-mono text-[12.5px] text-accent tracking-[0.12em] uppercase mb-3">
             Blog
           </p>

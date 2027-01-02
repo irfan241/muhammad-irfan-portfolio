@@ -26,7 +26,7 @@ export default function Projects() {
         {projects.map((project) => (
           <article
             key={project.slug}
-            className="reveal border-t-2 border-ink pt-8 mb-14 grid lg:grid-cols-[0.92fr_1.08fr] gap-8 lg:gap-12"
+            className="reveal border-t border-line pt-7 mb-10 grid lg:grid-cols-[0.92fr_1.08fr] gap-8 lg:gap-12"
           >
             <div className="flex flex-col gap-4">
               <span className="self-start font-mono text-[11.5px] uppercase tracking-[0.1em] text-accent">

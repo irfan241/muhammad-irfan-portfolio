@@ -7,7 +7,7 @@ export default function Hero() {
     <section
       id="home"
       aria-label="Introduction"
-      className="relative pt-12 pb-[64px] md:pt-[72px] md:pb-[80px]"
+      className="relative pt-10 pb-[36px] md:pt-[52px] md:pb-[40px]"
     >
       <div className="wrap relative">
         <div className="grid lg:grid-cols-[1.15fr_0.85fr] gap-11 lg:gap-16 items-start">
@@ -17,14 +17,19 @@ export default function Hero() {
               Open to Data Analyst opportunities · Lahore &amp; remote
             </p>
 
-            <h1 className="hero-anim text-[clamp(46px,6.5vw,76px)] tracking-[-0.015em]" style={{ "--hero-delay": "0.08s" }}>
-              Muhammad Irfan
-              <span className="block text-accent text-[clamp(28px,3.8vw,42px)] mt-2 tracking-[-0.01em]">
-                Data Analyst
-              </span>
+            <h1 className="hero-anim text-[clamp(42px,5.6vw,66px)] tracking-[-0.015em] max-w-[12em]" style={{ "--hero-delay": "0.08s" }}>
+              Turning business data into clear decisions.
             </h1>
 
-            <p className="hero-anim font-mono text-[13.5px] text-muted mt-7 border-y border-line py-3.5 leading-[1.9]" style={{ "--hero-delay": "0.16s" }}>
+
+            <p className="hero-anim text-[18.5px] text-muted mt-6 max-w-[36em]" style={{ "--hero-delay": "0.16s" }}>
+              Since 2021 I have worked with{" "}
+              <strong className="text-ink-2">Amazon e-commerce and advertising data</strong>,
+              tracking spend, sales and conversion every day. I now bring that same commercial
+              understanding to data analysis with MS Excel, SQL, Power BI and Python.
+            </p>
+
+            <p className="hero-anim font-mono text-[13.5px] text-muted mt-6 leading-[1.9]" style={{ "--hero-delay": "0.32s" }}>
               <b className="text-ink-2 font-semibold">MS Excel</b> ·{" "}
               <b className="text-ink-2 font-semibold">SQL</b> ·{" "}
               <b className="text-ink-2 font-semibold">Power BI</b> ·{" "}
@@ -32,15 +37,7 @@ export default function Hero() {
               Predictive Analytics
             </p>
 
-            <p className="hero-anim text-[18.5px] text-muted mt-6 max-w-[36em]" style={{ "--hero-delay": "0.24s" }}>
-              I turn raw business data into clear insights that help people decide what to do
-              next. Since 2021 I have worked with{" "}
-              <strong className="text-ink-2">Amazon e-commerce and advertising data</strong>,
-              tracking spend, sales and conversion every day. I now bring that same commercial
-              understanding to data analysis with MS Excel, SQL, Power BI and Python.
-            </p>
-
-            <div className="hero-anim flex flex-wrap gap-3.5 mt-8" style={{ "--hero-delay": "0.32s" }}>
+            <div className="hero-anim flex flex-wrap gap-3.5 mt-8" style={{ "--hero-delay": "0.4s" }}>
               <a href="#projects" className="btn btn-primary">
                 Explore My Projects
                 <Icon name="arrowRight" className="w-[18px] h-[18px]" />
@@ -125,7 +122,7 @@ export default function Hero() {
         </div>
 
         <div
-          className="reveal mt-[64px] border-t-2 border-ink grid grid-cols-2 lg:grid-cols-4"
+          className="reveal mt-[40px] border-t border-line grid grid-cols-2 lg:grid-cols-4"
           aria-label="Profile summary"
         >
           {facts.map((fact, index) => (

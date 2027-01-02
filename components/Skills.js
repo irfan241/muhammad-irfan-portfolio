@@ -15,7 +15,7 @@ export default function Skills() {
           {skillCategories.map((category) => (
             <article
               key={category.title}
-              className="reveal grid md:grid-cols-[0.9fr_1.1fr] gap-x-12 gap-y-3 border-t border-line py-7 first:border-t-0 first:pt-0"
+              className="reveal grid md:grid-cols-[0.9fr_1.1fr] gap-x-12 gap-y-3 border-t border-line py-6 first:border-t-0 first:pt-0"
             >
               <div className="flex items-start gap-3.5">
                 <span className="text-accent mt-1">

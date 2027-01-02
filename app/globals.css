@@ -100,7 +100,7 @@
   }
 
   .section-pad {
-    @apply py-[64px] md:py-[88px];
+    @apply py-[44px] md:py-[56px];
   }
 
   /* Buttons: flat, near-square, no lift or glow on hover */
